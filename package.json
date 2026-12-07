@@ -11,7 +11,7 @@
     "test": "prove -lr t"
   },
   "devDependencies": {
-    "vite": "^8.4.0"
+    "vite": "^8.4.1"
   },
   "dependencies": {
     "pdf-reorganizer": "^0.5.1"
